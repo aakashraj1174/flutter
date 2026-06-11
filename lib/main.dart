@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart'; // Imports the core Material Design widgets
 import 'screens/user_profile_page.dart'; // Imports the user profile page
+import 'provider/theme_provider.dart'; // import the theme page
 void main() {
   // The main entry point where Dart starts executing your program.
   runApp(const MyApp()); // Makes MyApp the root of the widget tree.
